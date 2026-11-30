@@ -2,8 +2,9 @@
 '''pip install "snowflake-connector-python[pandas]'''
 
 import os
-from dotenv import load_dotenv
+
 import snowflake.connector
+from dotenv import load_dotenv
 
 load_dotenv()
 
