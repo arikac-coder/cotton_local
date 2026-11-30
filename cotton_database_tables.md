@@ -112,6 +112,8 @@
 | `COLLAB_ID` | FK → COLLABORATOR | |
 | `EXP_TYPE` | | |
 
+### Plot level data
+
 ### PLOT
 
 | Column | Type / Restriction | Default / Example |
