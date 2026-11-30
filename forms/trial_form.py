@@ -17,6 +17,7 @@ def get_connection():
         database=os.getenv("SNOWFLAKE_DATABASE"),
         schema="COTTON",
         warehouse=os.getenv("SNOWFLAKE_WAREHOUSE"),
+        enable_server_session_keep_alive_auto_detection = False,
         client_store_temporary_credential=True,
         # role="SNOWFLAKE_ROLE",
     )

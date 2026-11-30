@@ -13,9 +13,10 @@ con = snowflake.connector.connect(
     account=os.getenv("SNOWFLAKE_ACCOUNT"),
     authenticator="externalbrowser",  # opens a browser window for SSO login
     database=os.getenv("SNOWFLAKE_DATABASE"),
-    # schema=os.getenv("SNOWFLAKE_SCHEMA"),   # optional
+    # schema="SNOWFLAKE_SCHEMA",   # optional
     warehouse=os.getenv("SNOWFLAKE_WAREHOUSE"),
-    # role=os.getenv("SNOWFLAKE_ROLE"),       # optional
+    # role="SNOWFLAKE_ROLE",       # optional,
+    enable_server_session_keep_alive_auto_detection = False
 )
 
 cur = con.cursor()

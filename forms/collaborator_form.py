@@ -16,6 +16,7 @@ def get_connection():
         database=os.getenv("SNOWFLAKE_DATABASE"),
         schema="COTTON",
         warehouse=os.getenv("SNOWFLAKE_WAREHOUSE"),
+        enable_server_session_keep_alive_auto_detection = False,
         client_store_temporary_credential=True,
         # role=os.getenv("SNOWFLAKE_ROLE"),
     )
@@ -38,7 +39,7 @@ except snowflake.connector.errors.Error as e:
     st.error(f"Could not load dropdown options: {e}")
     st.stop()
 
-st.title("Add a record")
+st.title("Add a collaborator")
 
 with st.form("entry_form", clear_on_submit=True):
     first_name = st.text_input("First Name")
