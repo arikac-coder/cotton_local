@@ -102,9 +102,6 @@ if submitted:
     elif lat is None or lon is None:
         st.error("Latitude and longitude are required.")
     else:
-        exp_type_value = (
-            EXPERIMENT_TYPE[exp_type_name] if EXP_TYPE_STORES_ID else exp_type_name
-        )
         try:
             with con.cursor() as cur:
                 cur.execute(
@@ -116,7 +113,7 @@ if submitted:
                         INSTITUTION[institution_name],
                         lat,
                         lon,
-                        exp_type_value,
+                        EXPERIMENT_TYPE[exp_type_name],
                         site_name.strip(),
                         STATE[state_name],
                     ),

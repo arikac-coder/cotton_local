@@ -95,7 +95,7 @@ if submitted:
         try:
             with con.cursor() as cur:
                 cur.execute(
-                    "INSERT INTO TRIAL (study_id, year, site_id, collab_id, exp_type_id) "
+                    "INSERT INTO TRIAL (study_id, year, site_id, collab_id, exp_type) "
                     "VALUES (%s, %s, %s, %s, %s)",
                     (
                         STUDY[study_name],
